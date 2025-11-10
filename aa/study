@@ -1,0 +1,10 @@
+ルーティング　urls.py
+ビュー　views.py
+テンプレート　HTMLファル
+models.py
+マイグレート ->0001
+入力フォーム　forms.py　#contact form 
+時間差で入力させたのを相手側に飛ばす -> contact
+def #関数
+上書き #オーバーライド
+
